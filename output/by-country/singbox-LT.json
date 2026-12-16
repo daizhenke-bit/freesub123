@@ -4,23 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
-      "server": "82.24.145.123",
-      "server_port": 443,
-      "uuid": "98ee4378-7ea1-4578-ba6d-c3bbe1d615bb",
+      "server": "87.86.208.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "ac41bet.lt1.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI",
-          "short_id": "392a64e80208ccbf"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
