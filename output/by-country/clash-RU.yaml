@@ -18,36 +18,6 @@ proxies:
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 95.129.236.54
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  tls: true
-  servername: lk.nehtar.online
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/664a6330e44c11cef47aba817f840caa
-    headers:
-      Host: lk.nehtar.online
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: api.14887277.xyz
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   server: 188.130.139.13
   port: 8506
   udp: true
@@ -58,6 +28,26 @@ proxies:
   servername: figuno.karzino-connected.com
   skip-cert-verify: false
   client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: nd2.efv.me
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5b8b7a66-9e15-473b-8c67-ac3fa7191808
+  tls: true
+  servername: nd2.efv.me
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 proxy-groups:
 - name: PROXIES
   type: select
