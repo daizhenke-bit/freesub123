@@ -16,6 +16,19 @@ proxies:
     public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
     short-id: a0965d38b04e
   servername: www.netlify.com
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 91.132.190.191
+  port: 443
+  udp: true
+  type: vless
+  uuid: 86fc90d5-67de-46cb-b1b9-c98067c80df9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
+    short-id: 793396d68d218397
+  servername: www.wildberries.ru
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -23,11 +36,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
 rules:
 - MATCH,PROXIES
