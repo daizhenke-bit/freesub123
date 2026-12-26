@@ -5,20 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 162.159.249.219
-  port: 443
+  server: 104.26.0.1
+  port: 2052
   udp: true
   type: vless
-  uuid: b538377e-c372-414d-bd02-becfed21852f
-  tls: true
-  servername: shazam.wbciran.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   network: ws
   ws-opts:
-    path: /u7HtaBd
+    path: /rain1226
     headers:
-      Host: shazam.wbciran.com
+      Host: eu02.123450908.xyz
 proxy-groups:
 - name: PROXIES
   type: select
